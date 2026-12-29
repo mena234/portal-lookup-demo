@@ -2,7 +2,7 @@
 
 A customer portal lookup prototype that makes an automation workflow visible. Submit a fictional account reference, follow the execution timeline, and explore session recovery, retries, and failure handling.
 
-**[Open the live demo](https://portal-lookup-demo.ramzy.tech/)** · [Developer guide](DEVELOPMENT.md)
+**[Open the live demo](https://portal-lookup-demo.mina299222.chatgpt.site/)** · [Developer guide](DEVELOPMENT.md)
 
 ## What you can explore
 

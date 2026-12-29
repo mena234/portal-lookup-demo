@@ -1,6 +1,6 @@
 # Portal Lookup Demo: developer guide
 
-[Back to the project overview](README.md) · [Live demo](https://portal-lookup-demo.ramzy.tech/)
+[Back to the project overview](README.md) · [Live demo](https://portal-lookup-demo.mina299222.chatgpt.site/)
 
 These notes retain implementation details and earlier verification records. Deployment identifiers and hosted configuration refer to the original deployment; configure your own project, resources, and secrets when deploying a fork. Historical test results are not a claim that a fresh installation was tested during this documentation update.
 
